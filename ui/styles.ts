@@ -1,0 +1,2 @@
+export const inputClasses = "w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl text-gray-800 placeholder-gray-400 focus:bg-white focus:outline-none focus:border-teal-500 focus:ring-4 focus:ring-teal-500/10 transition-all duration-200 ease-in-out shadow-sm";
+export const labelClasses = "block text-gray-600 text-sm font-semibold mb-2 ml-1 flex items-center";
